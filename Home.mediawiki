@@ -1,7 +1,7 @@
 SKilL binding generator feature matrix:
 (will make sense and be updated after experimantal branch has been merged into master)
 
-{| class="wikitable" style="text-align: center; color: green;"
+{| class="wikitable" style="text-align: center;"
 |-
 !
 ! Scala
@@ -11,23 +11,23 @@ SKilL binding generator feature matrix:
 ! Haskell
 |-
 !Basic
-| style="color: green;"| -done-
-| style="background-color: green;"| -done-
-| style="background-color: gray;"| testing
+! -done-
+! -done-
+| testing
 | ???
 | ???
 |-
 !Core
-| style="background-color:yellow;"| no extensions
-| style="background-color:yellow;"| no extensions
-| style="background-color:red;"| only floats 
+| extensions disabled
+| no extensions
+| only floats 
 | ???
 | ???
 |-
 !Full
-| style="background-color:yellow;"| no fancy types 
-| style="background-color:red;"| none 
-| style="background-color:red;"| none 
+| no fancy types 
+| none 
+| none 
 | ??? 
 | ???
 |}
