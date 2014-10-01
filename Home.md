@@ -1,37 +1,18 @@
 SKilL binding generator feature matrix:
 (will make sense and be updated after experimantal branch has been merged into master)
+(this will be split into features described in V1.0 Appendix E)
 
-  | Scala | Ada | Java | C | Haskell 
---|:-----:|:---:|:----:|:-:|:-------:
-Basic| :white_check_mark:| :white_check_mark:| testing| ???| ??? 
+| | Scala | Ada | Java | C | Haskell|
+|---|:---:|:---:|:----:|---|:------:|
+|Basic| :white_check_mark: | :white_check_mark: | :warning: | :grey_question: | :grey_question: |
+|Core| :white_check_mark: :x: :new_moon: | :white_check_mark: :new_moon: | :baby_symbol: :warning: | :grey_question: | :grey_question: |
+|Full| :white_check_mark: :x: | :new_moon: | :new_moon: | :grey_question: | :grey_question: |
 
-{| class="wikitable" style="text-align: center;"
-|-
-!
-! Scala
-! Ada
-! Java
-! C
-! Haskell
-|-
-!Basic
-! :white_check_mark:
-! :white_check_mark:
-| testing
-| ???
-| ???
-|-
-!Core
-| extensions disabled
-| no extensions
-| only floats 
-| ???
-| ???
-|-
-!Full
-| no fancy types 
-| none 
-| none 
-| ??? 
-| ???
-|}
+
+:white_check_mark: = passes all test
+:warning: = fails tests
+:baby_symbol: = initial immature implemantion
+:x: = removed
+:new_moon: = unimplemented feature
+:ballot_box_with_check: = not available in that language
+:grey_question: = unknown
