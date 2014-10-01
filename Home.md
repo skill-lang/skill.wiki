@@ -1,6 +1,10 @@
 SKilL binding generator feature matrix:
 (will make sense and be updated after experimantal branch has been merged into master)
 
+  | Scala | Ada | Java | C | Haskell 
+--|:-----:|:---:|:----:|:-:|:-------:
+Basic| :white_check_mark:| :white_check_mark:| testing| ???| ??? 
+
 {| class="wikitable" style="text-align: center;"
 |-
 !
@@ -11,8 +15,8 @@ SKilL binding generator feature matrix:
 ! Haskell
 |-
 !Basic
-! -done-
-! -done-
+! :white_check_mark:
+! :white_check_mark:
 | testing
 | ???
 | ???
