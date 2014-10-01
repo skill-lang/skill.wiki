@@ -1,0 +1,12 @@
+SKilL binding generator feature matrix:
+(will make sense and be updated after experimantal branch has been merged into master)
+
+{| class="wikitable" style="background-color:green"
+! ! Scala ! Ada ! Java ! C ! Haskell
+|-
+|Basic | style="background-color:green" -done- | style="background-color:green" -done- | style="background-color:gray" testing | ??? | ???
+|-
+|Core | style="background-color:yellow" no extensions | style="background-color:yellow" no extensions | style="background-color:red" only floats | ??? | ???
+|-
+|Full | style="background-color:yellow" no fancy types | style="background-color:red" none | style="background-color:red" none | ??? | ???
+|}
