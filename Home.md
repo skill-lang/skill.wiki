@@ -7,7 +7,7 @@ SKilL binding generator feature matrix:
 |Basic| :white_check_mark: | :white_check_mark: | :white_check_mark: | :grey_question: | :grey_question: | :ballot_box_with_check: |
 |Core| :white_check_mark: :new_moon: | :white_check_mark: :new_moon: | :white_check_mark: :new_moon: | :grey_question: | :grey_question: | :ballot_box_with_check: |
 |Full| :white_check_mark: :new_moon: | :baby_symbol: :new_moon: | :white_check_mark: :new_moon: | :grey_question: | :grey_question: | :white_check_mark: |
-|Tests| :suspect: | :suspect:  | :finnadie: | :godmode: | :grey_question: | :godmode: |
+|Tests| :suspect: | :suspect:  | :godmode: | :finnadie: | :grey_question: | :godmode: |
 
 
 :white_check_mark: = passes all test
